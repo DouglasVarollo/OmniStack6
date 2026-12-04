@@ -1904,10 +1904,10 @@ mongodb@4.17.2:
     "@aws-sdk/credential-providers" "^3.186.0"
     "@mongodb-js/saslprep" "^1.1.0"
 
-mongoose@^6.13.12:
-  version "6.13.12"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-6.13.12.tgz#88e3e853a4efd74c1c5f536f115bda1e50cec74e"
-  integrity sha512-VljZzIHa///LQAwM15y8V3lgpi2+/+AcLmjb98Dsyxe3sCF0yxb3i+10+rxS5Z0QzVM2/p7ibNITfjnQP47Azw==
+mongoose@^6.13.13:
+  version "6.13.13"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-6.13.13.tgz#563218b21de7b16d8969eebbee1be17e7e3f9b5c"
+  integrity sha512-cOejrboAXJiYEOloY8YEfNElNbpeAPNMgCsnTdxSOQJzC1k0lqTCv7PAJJzjvxNWkctSMzhYHFbzdz1JXnHnUQ==
   dependencies:
     bson "^4.7.2"
     kareem "2.5.1"
